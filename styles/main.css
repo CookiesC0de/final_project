@@ -97,6 +97,11 @@ section p {
     margin-bottom: .75em;
 }
 
+section ul {
+    margin: 0 0 .75em 1.5em;
+    line-height: 1.6;
+}
+
 section img {
     float: left;
     width: 45%;
